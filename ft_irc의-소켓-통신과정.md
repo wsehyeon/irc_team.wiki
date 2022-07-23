@@ -102,3 +102,15 @@ send(it->first, str.c_str(), str.length(), 0);
 # 6. 연결 종료
 
 : close 함수를 이용하여 소켓 디스크립터를 닫는다.
+```cpp
+// 서버 클래스 소멸자에 구현된 클라이언트fd를 close
+std::map<int, Client *>::iterator it = _clientList.begin();
+for(; it != _clientList.end(); it++)
+		close((*it)->first);
+
+// quit에 구현된 close
+close(client->getClientFd());
+
+// server.execute에 구현된 서버소켓 close
+close(_serverSocketFd);
+```

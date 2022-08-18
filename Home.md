@@ -16,3 +16,4 @@ Welcome to the ft_irc_team wiki!
 - 떨어져 있는 두 호스트를 연결해주는 데이터 통로
 - 인터페이스 역할을 하는 구조체로 데이터를 주고 받을 수 있다.
 - 소켓의 역할에 따라 서버 소켓, 클라이언트 소켓으로 구분된다.
+- [ft_irc의 소켓 통신과정](https://github.com/42swang/ft_irc_team/wiki/ft_irc%EC%9D%98-%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0%EA%B3%BC%EC%A0%95)

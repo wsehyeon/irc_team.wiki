@@ -1,5 +1,7 @@
 ## 서버소켓 플로우차트
-![ft_irc 소켓통신](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1e4ce0af-57b5-4b6c-adf4-82d3d48669e9/ft_irc-socket.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220723%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220723T070718Z&X-Amz-Expires=86400&X-Amz-Signature=b91f75131694c23c4dcc72cbd33bca23326dc3044a9856b3651eee36a444c9bd&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22ft_irc-socket.png%22&x-id=GetObject)
+- 일반적인 서버의 소켓통신 과정 && ft_irc_team 서버의 소켓통신 과정  
+<img src="https://github.com/42swang/ft_irc_team/blob/master/server-soket.png" width="300" height="400"/>
+<img src="https://github.com/42swang/ft_irc_team/blob/master/ft_irc-socket.png" width="200" height="400"/>
 
 # 1. 서버 소켓 생성
 
@@ -99,7 +101,7 @@ send(it->first, str.c_str(), str.length(), 0);
 
 - send 와 recv는 마지막 인자로 옵션을 받을 수 있음. 여기선 사용하지 않았음
 
-# 6. 연결 종료
+# 6. 클라이언트와 연결 종료 시
 
 : close 함수를 이용하여 소켓 디스크립터를 닫는다.
 ```cpp

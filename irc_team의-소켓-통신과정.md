@@ -1,7 +1,7 @@
 ## 서버소켓 플로우차트
 - 일반적인 서버의 소켓통신 과정 && irc_team 서버의 소켓통신 과정  
-<img src="https://github.com/42swang/irc_team/blob/master/server-soket.png" width="300" height="400"/>
-<img src="https://github.com/42swang/irc_team/blob/master/ft_irc-socket.png" width="200" height="400"/>
+<img src="https://github.com/42swang/ft_irc_team/blob/master/server-soket.png" width="300" height="400"/>
+<img src="https://github.com/42swang/ft_irc_team/blob/master/ft_irc-socket.png" width="200" height="400"/>
 
 # 1. 서버 소켓 생성
 

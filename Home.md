@@ -1,4 +1,4 @@
-Welcome to the ft_irc_team wiki!
+Welcome to the irc_team wiki!
 
 ## IRC
 - Internet Relay chat, 실시간 인터넷 채팅 프로토콜의 시초
